@@ -1,0 +1,14 @@
+[project]
+name = "pdf-extraction-benchmark"
+version = "0.1.0"
+description = "Benchmark de fidelidade e rastreabilidade de artigos em PDF"
+requires-python = ">=3.12,<3.13"
+dependencies = ["pypdf>=6,<7"]
+
+[dependency-groups]
+dev = ["pytest>=8,<9"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+

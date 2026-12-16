@@ -1,0 +1,5 @@
+[project]
+name = "pdf-benchmark-mineru"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = ["mineru==4.0.10", "docvortex==0.5.4"]

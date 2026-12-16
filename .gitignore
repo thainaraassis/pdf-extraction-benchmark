@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.uv-cache/
+
+# macOS
+.DS_Store
+
+# artigos, gabarito e saídas com o texto dos artigos.
+data/
+outputs/
+runs/
+
+# Pesos e caches dos modelos, a origem e os hashes ficam em environments/*/models-manifest.json.
+models/
+environments/*/models/
+environments/*/models-extended/
+environments/*/cache/
+environments/*/tessdata/
+environments/*/bin/
+environments/*/distributions/

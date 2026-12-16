@@ -1,0 +1,17 @@
+{
+  "id": "granite-docling-258m-mlx",
+  "pipeline": "vlm",
+  "device": "mps",
+  "threads": 4,
+  "image_export_scale": 2.0,
+  "input": "original PDFs from data/manifest.jsonl",
+  "enrichments": false,
+  "remote_services": false,
+  "output_policy": "Native library exports; no textual repair. PNG encoding uses PIL on Docling-provided images. Confidence/timings use native model serialization.",
+  "scope": "Two exploratory pilots; no overall accuracy or final ranking.",
+  "models_dir": "environments/docling-mlx/models",
+  "models_manifest": "environments/docling-mlx/models-manifest.json",
+  "vlm_preset": "granite_docling",
+  "vlm_engine": "mlx",
+  "environment_dir": "environments/docling-mlx"
+}

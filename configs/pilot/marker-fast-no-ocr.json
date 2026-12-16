@@ -1,0 +1,12 @@
+{
+  "mode": "fast",
+  "use_llm": false,
+  "force_ocr": false,
+  "disable_ocr": true,
+  "strip_existing_ocr": false,
+  "paginate_output": true,
+  "keep_pageheader_in_output": true,
+  "keep_pagefooter_in_output": true,
+  "extract_images": true,
+  "pdftext_workers": 1
+}

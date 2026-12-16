@@ -1,0 +1,60 @@
+{
+  "tool_version": "4.0.10",
+  "docvortex_version": "0.5.4",
+  "articles": [
+    "CD001797_Hughes_2008",
+    "CD001797_Vermeulen_1993"
+  ],
+  "common": {
+    "image_analysis": false,
+    "small_backend": "onnx",
+    "table_device": "cpu",
+    "vlm_engine": "llama-cpp",
+    "vlm_transport": "loopback HTTP",
+    "vlm_slots": 1,
+    "vlm_context": "full GGUF context",
+    "processing_window_pages": 2,
+    "format": "zip",
+    "pages": "all",
+    "timeout_seconds": 3600,
+    "llm_aided": false
+  },
+  "configurations": [
+    {
+      "code": "U0",
+      "id": "flash-auto-local",
+      "tier": "flash",
+      "ocr_mode": "auto"
+    },
+    {
+      "code": "U1",
+      "id": "basic-auto-local",
+      "tier": "basic",
+      "ocr_mode": "auto"
+    },
+    {
+      "code": "U2",
+      "id": "basic-ocr-local",
+      "tier": "basic",
+      "ocr_mode": "ocr"
+    },
+    {
+      "code": "U3",
+      "id": "standard-auto-local",
+      "tier": "standard",
+      "ocr_mode": "auto"
+    },
+    {
+      "code": "U4",
+      "id": "standard-ocr-local",
+      "tier": "standard",
+      "ocr_mode": "ocr"
+    },
+    {
+      "code": "U5",
+      "id": "advanced-auto-local",
+      "tier": "advanced",
+      "ocr_mode": "auto"
+    }
+  ]
+}

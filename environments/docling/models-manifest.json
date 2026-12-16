@@ -1,0 +1,234 @@
+{
+  "created_utc": "2026-09-16T00:27:02.123896+00:00",
+  "files": {
+    "RapidOcr/PP-OCRv6_det_small.onnx": {
+      "sha256": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+      "bytes": 9929594
+    },
+    "RapidOcr/PP-OCRv6_rec_small.onnx": {
+      "sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+      "bytes": 21234383
+    },
+    "RapidOcr/ch_ppocr_mobile_v2.0_cls_mobile.onnx": {
+      "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+      "bytes": 585532
+    },
+    "docling-project--TableFormerV2/.gitattributes": {
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "bytes": 1519
+    },
+    "docling-project--TableFormerV2/config.json": {
+      "sha256": "86475d3ca5e2cf73a50c9919b8ee26412524e09699bc4a7c41be40afae77cc9b",
+      "bytes": 353
+    },
+    "docling-project--TableFormerV2/generation_config.json": {
+      "sha256": "3d37070771271bf6437630f080de1ada8a0c080d3b261167e5273400a39ef5aa",
+      "bytes": 65
+    },
+    "docling-project--TableFormerV2/model.safetensors": {
+      "sha256": "8a640f1e6d4c69769e8bb968bfe29596559817bf165441e1dd5c69186663aa25",
+      "bytes": 209735468
+    },
+    "docling-project--TableFormerV2/special_tokens_map.json": {
+      "sha256": "ea9f22f875c9ea4aa7ce48765a209c9def98ca828057f5012ccf31795e970585",
+      "bytes": 553
+    },
+    "docling-project--TableFormerV2/tokenizer.json": {
+      "sha256": "257d975b51b251f3b234e7d3f7eea8acba183234ceb36ca82b0f60b374ced0e3",
+      "bytes": 2914
+    },
+    "docling-project--TableFormerV2/tokenizer_config.json": {
+      "sha256": "72706205d804da10ecb8cf59dc17d9902cf0c3894232ed5e90fa176cb1cf41c8",
+      "bytes": 2477
+    },
+    "docling-project--docling-layout-heron/.gitattributes": {
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "bytes": 1519
+    },
+    "docling-project--docling-layout-heron/README.md": {
+      "sha256": "175700839bc7808eac6af1d0c23e4f483606ab2276fe01122f4093e61a1a65b6",
+      "bytes": 3219
+    },
+    "docling-project--docling-layout-heron/config.json": {
+      "sha256": "fdea30805ce2f5666b147fca941dcdd27ad468e27d6ed21902207d3da056a97d",
+      "bytes": 3268
+    },
+    "docling-project--docling-layout-heron/docling_heron_400.png": {
+      "sha256": "e7f78610372b32a7938e480d2c7fa1c3037ee170bd82282a5bd026232f6e6f9e",
+      "bytes": 96925
+    },
+    "docling-project--docling-layout-heron/model.safetensors": {
+      "sha256": "00333a43451945aaf89db8ca9c0a17e75d1537c17db60fdb91aa95f4c7929e0c",
+      "bytes": 171658996
+    },
+    "docling-project--docling-layout-heron/preprocessor_config.json": {
+      "sha256": "cd38cd59999e7a95d68e487fbe5132df3d4e5c32a0836add57e6126ba0c4eaf1",
+      "bytes": 444
+    },
+    "docling-project--docling-layout-heron-onnx/.gitattributes": {
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "bytes": 1519
+    },
+    "docling-project--docling-layout-heron-onnx/README.md": {
+      "sha256": "48de0f07390f6823a225ce8aab348e7b57408534b56b71f1433ed6280456597f",
+      "bytes": 294
+    },
+    "docling-project--docling-layout-heron-onnx/config.json": {
+      "sha256": "c6e67b6cdf64fa245779d0409bb994aa96e8c1790e15ec07a65843628e232180",
+      "bytes": 878
+    },
+    "docling-project--docling-layout-heron-onnx/model.onnx": {
+      "sha256": "59c81a3a2923042d85034ffc487f8f47e4854117e879aef89b2b9f728fb4922a",
+      "bytes": 171220471
+    },
+    "docling-project--docling-layout-heron-onnx/preprocessor_config.json": {
+      "sha256": "54d086cf0d7d371f7fac36e5d3a0dae31e211298affc816106cc376506799d58",
+      "bytes": 445
+    },
+    "docling-project--docling-models/.gitattributes": {
+      "sha256": "360aba3ff7ce75396f13f0a77925fe9e79997e8d4bac064595ebb00c82700386",
+      "bytes": 1905
+    },
+    "docling-project--docling-models/.gitignore": {
+      "sha256": "b44b404189eaff3631c470946e7350c2e88cead304d332a8ad50325e6f56e95d",
+      "bytes": 5180
+    },
+    "docling-project--docling-models/README.md": {
+      "sha256": "d17f233378eff1240b623b36da76ee8b40afcca05d505949713bf03f7e00822a",
+      "bytes": 3413
+    },
+    "docling-project--docling-models/config.json": {
+      "sha256": "9c34024dc28ff47b75818f415e769809798c29bf9bde6f2ccc63a4acb62396d9",
+      "bytes": 41
+    },
+    "docling-project--docling-models/model_artifacts/tableformer/accurate/tableformer_accurate.safetensors": {
+      "sha256": "2a7d6c924b3cd12fb99a09280ca9c33a89c5d60b93253617d2e088c1a40374d9",
+      "bytes": 212758388
+    },
+    "docling-project--docling-models/model_artifacts/tableformer/accurate/tm_config.json": {
+      "sha256": "984e122ceb8ccf84d84c9d2882f6f2302a44b4f1e577babd6289892c36f3cffd",
+      "bytes": 7060
+    },
+    "docling-project--docling-models/model_artifacts/tableformer/fast/tableformer_fast.safetensors": {
+      "sha256": "3119563aab5a7c96fda4d621119b63fd8806272b86c30936d15507616422f718",
+      "bytes": 145453276
+    },
+    "docling-project--docling-models/model_artifacts/tableformer/fast/tm_config.json": {
+      "sha256": "dca6762508dddfae6d57d6cb4ef822c6000119dff0f3b6489db7413118c2622a",
+      "bytes": 7060
+    },
+    "ibm-granite--granite-docling-258M/.gitattributes": {
+      "sha256": "ac7414e1a380803ade2fd0e73945a89898b5630939f73704f534c2ba8da74567",
+      "bytes": 1706
+    },
+    "ibm-granite--granite-docling-258M/README.md": {
+      "sha256": "b43727febeba2c6ce20b8746322e7687ca667d81a12d0364f346148f30622d84",
+      "bytes": 21039
+    },
+    "ibm-granite--granite-docling-258M/added_tokens.json": {
+      "sha256": "882e49757a3bea90e00df1d2dc8c18b2b526ff77380db20439feeb1f053a63cd",
+      "bytes": 35
+    },
+    "ibm-granite--granite-docling-258M/assets/granite_docling_split_page.png": {
+      "sha256": "a1bd51ff1cea9daabc7f00522c7cc4b5905fa5cd3f67c40d0d707ee0686ce94b",
+      "bytes": 2321944
+    },
+    "ibm-granite--granite-docling-258M/assets/new_arxiv.png": {
+      "sha256": "15e72aca956d9e796788eaa4b0debb9ae988ca7a9637ae3b6df1e6ce671d73d0",
+      "bytes": 523477
+    },
+    "ibm-granite--granite-docling-258M/chat_template.jinja": {
+      "sha256": "a4b0bf4348b014acca131da664d05b61e39d5dc8af980f1913846a57ccc6d289",
+      "bytes": 588
+    },
+    "ibm-granite--granite-docling-258M/config.json": {
+      "sha256": "4fbb5d2ad9549663e5740b36a5f45cb3d861d20d2e1c158af8569765f9864f30",
+      "bytes": 1641
+    },
+    "ibm-granite--granite-docling-258M/generation_config.json": {
+      "sha256": "369256b622c73d709b248da31ba4332ef19c01dec6e311d8e4b671bc1321bc06",
+      "bytes": 169
+    },
+    "ibm-granite--granite-docling-258M/granite_docling.png": {
+      "sha256": "f4d43939df541ab6958e989e7a6761a8db1ccb484dcb0c2749fedbb1357d2bb8",
+      "bytes": 2185867
+    },
+    "ibm-granite--granite-docling-258M/merges.txt": {
+      "sha256": "b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502",
+      "bytes": 916646
+    },
+    "ibm-granite--granite-docling-258M/model.safetensors": {
+      "sha256": "1cdad234deb1cde18ee6a586f849057f19851daf1fedce2e40aff791dbe46f61",
+      "bytes": 515093104
+    },
+    "ibm-granite--granite-docling-258M/preprocessor_config.json": {
+      "sha256": "6cb6e36d6fcb88ca1502c4a26750715dc3e7dedddc9a8f17b27d8d167d1457e7",
+      "bytes": 486
+    },
+    "ibm-granite--granite-docling-258M/processor_config.json": {
+      "sha256": "e7bff42da73ae9eec9042ef20e066e11f1ee20f025358ff79131e3c0fb549b46",
+      "bytes": 68
+    },
+    "ibm-granite--granite-docling-258M/special_tokens_map.json": {
+      "sha256": "45c073d82ba37a1fc69c8d6a772d17a8e4f78b64b63c0fce2c77d18a3259d18e",
+      "bytes": 812
+    },
+    "ibm-granite--granite-docling-258M/tokenizer.json": {
+      "sha256": "673ef3c60759806916ebf37c5d9b79f7ffd53a1419f1ebd75bfec8f177c2b1b3",
+      "bytes": 7153134
+    },
+    "ibm-granite--granite-docling-258M/tokenizer_config.json": {
+      "sha256": "261f9491897226589c131a4ac5993c495eec2104dace144f69c397682865a3a0",
+      "bytes": 17774
+    },
+    "ibm-granite--granite-docling-258M/vocab.json": {
+      "sha256": "e2bad0ce74e6ddfece426ef99e18067f4a6c3d4e65bb6dd9cfd638450cca0142",
+      "bytes": 1612698
+    }
+  },
+  "hf_download_metadata": {
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/added_tokens.json.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\n2895b6710d6bb8d5e7cc5d1137d79eff8ad06df2\n1789518409.343743\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/model.safetensors.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\n1cdad234deb1cde18ee6a586f849057f19851daf1fedce2e40aff791dbe46f61\n1789518422.123285\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/.gitattributes.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\nc76042c46155b351d6ebec65be41e160988f4742\n1789518409.39336\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/tokenizer_config.json.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\n1b20bc7d876f053bf0bc1ef0fb25ef24e1ef6a61\n1789518409.7235599\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/chat_template.jinja.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\n3b66e93d4b31ff6ba4fbea744407c43bad179212\n1789518409.3933198\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/preprocessor_config.json.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\n893236748032d4bf033823d6a4a0d62b78b6bc0e\n1789518409.5599139\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/special_tokens_map.json.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\ne8e87b5f11beb05b0c8205811fc65d27d895ccc0\n1789518409.557027\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/config.json.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\n6a652f5b56550a9291c6a6bb019ade3744a8c8bb\n1789518409.2654989\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/processor_config.json.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\nb3b1deadd0e6e18c2070fdb0c29074892ea58ffe\n1789518409.559789\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/merges.txt.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\n354558edcdbd64ca7abd407b8be3d5d09d39d781\n1789518409.5291789\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/tokenizer.json.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\nd3eef61ed03b4b5f9a18bbd7c330a0ef7e5de02e\n1789518409.725744\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/generation_config.json.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\n172b1f940804da1f6d8b8c2a807e0f3163122211\n1789518409.390193\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/granite_docling.png.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\nf4d43939df541ab6958e989e7a6761a8db1ccb484dcb0c2749fedbb1357d2bb8\n1789518411.622391\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/vocab.json.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\n07fe068601babcefc22b1f9ce254ed0eede3d7fd\n1789518409.73617\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/README.md.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\n9ca91f891770e0e507bee3f299c01a9d72ae1775\n1789518409.393827\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/assets/granite_docling_split_page.png.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\na1bd51ff1cea9daabc7f00522c7cc4b5905fa5cd3f67c40d0d707ee0686ce94b\n1789518411.613431\n",
+    "ibm-granite--granite-docling-258M/.cache/huggingface/download/assets/new_arxiv.png.metadata": "982fe3b40f2fa73c365bdb1bcacf6c81b7184bfe\n15e72aca956d9e796788eaa4b0debb9ae988ca7a9637ae3b6df1e6ce671d73d0\n1789518411.3222651\n",
+    "docling-project--docling-layout-heron-onnx/.cache/huggingface/download/.gitattributes.metadata": "40bde044036bb181c130ddf6c51792187268748f\na6344aac8c09253b3b630fb776ae94478aa0275b\n1789396796.496908\n",
+    "docling-project--docling-layout-heron-onnx/.cache/huggingface/download/preprocessor_config.json.metadata": "40bde044036bb181c130ddf6c51792187268748f\n85fa3f04d309bd1e9e817669f2a6704c6f5a0e98\n1789396796.548799\n",
+    "docling-project--docling-layout-heron-onnx/.cache/huggingface/download/config.json.metadata": "40bde044036bb181c130ddf6c51792187268748f\ncef10999e937989e05c6ab0ba46faf60dcd4a958\n1789396796.555476\n",
+    "docling-project--docling-layout-heron-onnx/.cache/huggingface/download/model.onnx.metadata": "40bde044036bb181c130ddf6c51792187268748f\n59c81a3a2923042d85034ffc487f8f47e4854117e879aef89b2b9f728fb4922a\n1789396801.048824\n",
+    "docling-project--docling-layout-heron-onnx/.cache/huggingface/download/README.md.metadata": "40bde044036bb181c130ddf6c51792187268748f\n35f44979c88bb7eb71e70deca2ec1850295af2e1\n1789396796.415838\n",
+    "docling-project--docling-layout-heron/.cache/huggingface/download/model.safetensors.metadata": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8\n00333a43451945aaf89db8ca9c0a17e75d1537c17db60fdb91aa95f4c7929e0c\n1789396795.972476\n",
+    "docling-project--docling-layout-heron/.cache/huggingface/download/.gitattributes.metadata": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8\na6344aac8c09253b3b630fb776ae94478aa0275b\n1789396791.214816\n",
+    "docling-project--docling-layout-heron/.cache/huggingface/download/preprocessor_config.json.metadata": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8\nfcdff16b42e5ebc51d28f59184490c6eff91a88b\n1789396791.058229\n",
+    "docling-project--docling-layout-heron/.cache/huggingface/download/config.json.metadata": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8\n98434d37ace2399b824d685b0795ab7a68e53dd2\n1789396791.2152681\n",
+    "docling-project--docling-layout-heron/.cache/huggingface/download/docling_heron_400.png.metadata": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8\nd7a3a823e847c4b091ef0094bf9840129f167a62\n1789396791.215103\n",
+    "docling-project--docling-layout-heron/.cache/huggingface/download/README.md.metadata": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8\n2c5b32c47fb9789ed49606988f58bc4741a731ab\n1789396791.2030149\n",
+    "docling-project--TableFormerV2/.cache/huggingface/download/model.safetensors.metadata": "51559fad3946873e26a6f9b8e912f948e8745bef\n8a640f1e6d4c69769e8bb968bfe29596559817bf165441e1dd5c69186663aa25\n1789518408.800374\n",
+    "docling-project--TableFormerV2/.cache/huggingface/download/.gitattributes.metadata": "51559fad3946873e26a6f9b8e912f948e8745bef\na6344aac8c09253b3b630fb776ae94478aa0275b\n1789518403.491325\n",
+    "docling-project--TableFormerV2/.cache/huggingface/download/tokenizer_config.json.metadata": "51559fad3946873e26a6f9b8e912f948e8745bef\n4efb724ae364f4f7da35a8c01e07d67c09ca1718\n1789518403.4383948\n",
+    "docling-project--TableFormerV2/.cache/huggingface/download/special_tokens_map.json.metadata": "51559fad3946873e26a6f9b8e912f948e8745bef\naf17ac3ddd177784f91a2ae8d32a0092e19b06e4\n1789518403.438422\n",
+    "docling-project--TableFormerV2/.cache/huggingface/download/config.json.metadata": "51559fad3946873e26a6f9b8e912f948e8745bef\n03906da2503fb219bbb9af72c7496a06cc25d98f\n1789518403.557993\n",
+    "docling-project--TableFormerV2/.cache/huggingface/download/tokenizer.json.metadata": "51559fad3946873e26a6f9b8e912f948e8745bef\n448ae53380a118c32d309677f995723addd7a8c0\n1789518403.438952\n",
+    "docling-project--TableFormerV2/.cache/huggingface/download/generation_config.json.metadata": "51559fad3946873e26a6f9b8e912f948e8745bef\n21ff9678e35c694cd2d9cd98588e959d71a928fd\n1789518403.4272141\n",
+    "docling-project--docling-models/.cache/huggingface/download/.gitattributes.metadata": "fc0f2d45e2218ea24bce5045f58a389aed16dc23\n575b058b45230d48a06df9b1944f4bd40949db1d\n1789396801.620422\n",
+    "docling-project--docling-models/.cache/huggingface/download/config.json.metadata": "fc0f2d45e2218ea24bce5045f58a389aed16dc23\n4dc84c9101238bb955158144660155da99438490\n1789396801.602428\n",
+    "docling-project--docling-models/.cache/huggingface/download/.gitignore.metadata": "fc0f2d45e2218ea24bce5045f58a389aed16dc23\n9430eb3c89847aa8f80af5c96df3c348fca6da63\n1789396801.6018\n",
+    "docling-project--docling-models/.cache/huggingface/download/README.md.metadata": "fc0f2d45e2218ea24bce5045f58a389aed16dc23\n887b06ffad8cc669c554c6bebd703ba7bd11a417\n1789396801.490583\n",
+    "docling-project--docling-models/.cache/huggingface/download/model_artifacts/tableformer/fast/tm_config.json.metadata": "fc0f2d45e2218ea24bce5045f58a389aed16dc23\nd02c5889d288b8baefd42e9e4da094f0cea07bbe\n1789396801.540568\n",
+    "docling-project--docling-models/.cache/huggingface/download/model_artifacts/tableformer/fast/tableformer_fast.safetensors.metadata": "fc0f2d45e2218ea24bce5045f58a389aed16dc23\n3119563aab5a7c96fda4d621119b63fd8806272b86c30936d15507616422f718\n1789396807.4902651\n",
+    "docling-project--docling-models/.cache/huggingface/download/model_artifacts/tableformer/accurate/tableformer_accurate.safetensors.metadata": "fc0f2d45e2218ea24bce5045f58a389aed16dc23\n2a7d6c924b3cd12fb99a09280ca9c33a89c5d60b93253617d2e088c1a40374d9\n1789396808.309427\n",
+    "docling-project--docling-models/.cache/huggingface/download/model_artifacts/tableformer/accurate/tm_config.json.metadata": "fc0f2d45e2218ea24bce5045f58a389aed16dc23\n5036aa114b9393f607440cb0f6cc54229b5b30e1\n1789396801.6209111\n"
+  }
+}

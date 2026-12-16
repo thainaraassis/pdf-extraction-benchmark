@@ -1,0 +1,29 @@
+{
+  "code": "U0",
+  "environment": "mineru",
+  "python": "environments/mineru/.venv/bin/python",
+  "parameters": {
+    "id": "standard-auto-local",
+    "tier": "standard",
+    "ocr_mode": "auto",
+    "common": {
+      "image_analysis": false,
+      "small_backend": "onnx",
+      "table_device": "cpu",
+      "vlm_engine": "llama-cpp",
+      "vlm_transport": "loopback HTTP",
+      "vlm_slots": 1,
+      "vlm_context": "full GGUF context",
+      "processing_window_pages": 2,
+      "format": "zip",
+      "pages": "all",
+      "timeout_seconds": 3600,
+      "llm_aided": false
+    }
+  },
+  "timeout_seconds_per_call": 3600,
+  "formats": [
+    "combined"
+  ],
+  "scope": "eval20; fixed before execution; no article-specific tuning"
+}

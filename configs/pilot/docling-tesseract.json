@@ -1,0 +1,29 @@
+{
+  "id": "standard-tesseract-en",
+  "pipeline": "standard_pdf",
+  "ocr": {
+    "engine": "tesseract",
+    "lang": [
+      "iso:en"
+    ],
+    "mode": "default",
+    "command": "/opt/homebrew/bin/tesseract",
+    "psm": 3,
+    "model_path": "environments/docling/tessdata/eng.traineddata",
+    "model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+  },
+  "tables": {
+    "model": "TableFormer V1",
+    "mode": "accurate",
+    "do_cell_matching": true
+  },
+  "device": "cpu",
+  "threads": 4,
+  "image_export_scale": 2.0,
+  "ocr_scale": 3.0,
+  "input": "original PDFs from data/manifest.jsonl",
+  "enrichments": false,
+  "remote_services": false,
+  "output_policy": "Native library exports; no textual repair. PNG encoding uses PIL on Docling-provided images. Confidence/timings use native model serialization.",
+  "scope": "Two exploratory pilots; no overall accuracy or final ranking."
+}

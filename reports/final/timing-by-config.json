@@ -1,0 +1,65 @@
+[
+  {
+    "config": "P0",
+    "article_packages": 20,
+    "mean_minutes": 0.11236443204596677,
+    "median_minutes": 0.10979505590027352,
+    "maximum_minutes": 0.16158520346701455,
+    "total_minutes": 2.2472886409193356,
+    "calls_per_package": 2
+  },
+  {
+    "config": "D0",
+    "article_packages": 20,
+    "mean_minutes": 0.7748868178809062,
+    "median_minutes": 0.6553436551999766,
+    "maximum_minutes": 1.488291956250517,
+    "total_minutes": 15.497736357618123,
+    "calls_per_package": 1
+  },
+  {
+    "config": "D1",
+    "article_packages": 20,
+    "mean_minutes": 0.7177913207301269,
+    "median_minutes": 0.6763239135417582,
+    "maximum_minutes": 1.4785726798659502,
+    "total_minutes": 14.355826414602538,
+    "calls_per_package": 1
+  },
+  {
+    "config": "M0",
+    "article_packages": 20,
+    "mean_minutes": 10.779175224723197,
+    "median_minutes": 1.71350085590772,
+    "maximum_minutes": 70.4284775062338,
+    "total_minutes": 215.58350449446394,
+    "calls_per_package": 2
+  },
+  {
+    "config": "M1",
+    "article_packages": 20,
+    "mean_minutes": 59.134357753334335,
+    "median_minutes": 63.25595087084172,
+    "maximum_minutes": 92.6865924118174,
+    "total_minutes": 1182.6871550666867,
+    "calls_per_package": 2
+  },
+  {
+    "config": "U0",
+    "article_packages": 20,
+    "mean_minutes": 1.790013048820935,
+    "median_minutes": 1.3913303753501776,
+    "maximum_minutes": 4.134071459733726,
+    "total_minutes": 35.8002609764187,
+    "calls_per_package": 1
+  },
+  {
+    "config": "U1",
+    "article_packages": 20,
+    "mean_minutes": 7.8412143888901245,
+    "median_minutes": 7.763196901741321,
+    "maximum_minutes": 15.394313636100074,
+    "total_minutes": 156.82428777780248,
+    "calls_per_package": 1
+  }
+]

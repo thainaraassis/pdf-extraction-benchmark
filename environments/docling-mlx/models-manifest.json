@@ -1,0 +1,84 @@
+{
+  "created_utc": "2026-09-16T00:42:56.473973+00:00",
+  "repo": "ibm-granite/granite-docling-258M-mlx",
+  "revision": "e9939db25d2f296c8678d0491c4609a8c596c50a",
+  "files": {
+    "ibm-granite--granite-docling-258M-mlx/.gitattributes": {
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "bytes": 1519
+    },
+    "ibm-granite--granite-docling-258M-mlx/README.md": {
+      "sha256": "1aeb67f19678696c7ec6649cc4150a73c06fc2c0f216907943003c4a8d765ddf",
+      "bytes": 4588
+    },
+    "ibm-granite--granite-docling-258M-mlx/added_tokens.json": {
+      "sha256": "882e49757a3bea90e00df1d2dc8c18b2b526ff77380db20439feeb1f053a63cd",
+      "bytes": 35
+    },
+    "ibm-granite--granite-docling-258M-mlx/chat_template.jinja": {
+      "sha256": "a4b0bf4348b014acca131da664d05b61e39d5dc8af980f1913846a57ccc6d289",
+      "bytes": 588
+    },
+    "ibm-granite--granite-docling-258M-mlx/config.json": {
+      "sha256": "e5bfa734fb892953ee7eb69a378ad7cb52a66e046d46efc8987c450cfa122009",
+      "bytes": 6873
+    },
+    "ibm-granite--granite-docling-258M-mlx/generation_config.json": {
+      "sha256": "e90fc149327adfa563401b852408345a7f8415e576878e016de778b38818cac0",
+      "bytes": 169
+    },
+    "ibm-granite--granite-docling-258M-mlx/merges.txt": {
+      "sha256": "b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502",
+      "bytes": 916646
+    },
+    "ibm-granite--granite-docling-258M-mlx/model.safetensors": {
+      "sha256": "b0891fbbf7a634d3e778e2dadb9c972fa1a516eff88cb1b09452ed7f32c962ae",
+      "bytes": 630696724
+    },
+    "ibm-granite--granite-docling-258M-mlx/model.safetensors.index.json": {
+      "sha256": "576c0aaed5b79fc9d6dda76a5388c42026c4e9176f196c6df68f512a84a42f7c",
+      "bytes": 38105
+    },
+    "ibm-granite--granite-docling-258M-mlx/preprocessor_config.json": {
+      "sha256": "6cb6e36d6fcb88ca1502c4a26750715dc3e7dedddc9a8f17b27d8d167d1457e7",
+      "bytes": 486
+    },
+    "ibm-granite--granite-docling-258M-mlx/processor_config.json": {
+      "sha256": "e7bff42da73ae9eec9042ef20e066e11f1ee20f025358ff79131e3c0fb549b46",
+      "bytes": 68
+    },
+    "ibm-granite--granite-docling-258M-mlx/special_tokens_map.json": {
+      "sha256": "3e1c6950fd5624d1e6d60eea7110882c9743e37fa643364e17094466331e1cb5",
+      "bytes": 1078
+    },
+    "ibm-granite--granite-docling-258M-mlx/tokenizer.json": {
+      "sha256": "43de7f0b77e8ac9d1d39f21780281e209f6d4c3b2b18ab4c5c8eba66827ce8cd",
+      "bytes": 7153329
+    },
+    "ibm-granite--granite-docling-258M-mlx/tokenizer_config.json": {
+      "sha256": "ef21bfa4e14b96b54e9358a4a8e48a0aa1e07256304c9f51a088ce13dfd3105b",
+      "bytes": 17985
+    },
+    "ibm-granite--granite-docling-258M-mlx/vocab.json": {
+      "sha256": "e2bad0ce74e6ddfece426ef99e18067f4a6c3d4e65bb6dd9cfd638450cca0142",
+      "bytes": 1612698
+    }
+  },
+  "hf_download_metadata": {
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/added_tokens.json.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\n2895b6710d6bb8d5e7cc5d1137d79eff8ad06df2\n1789519361.77115\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/model.safetensors.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\nb0891fbbf7a634d3e778e2dadb9c972fa1a516eff88cb1b09452ed7f32c962ae\n1789519376.461788\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/.gitattributes.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\na6344aac8c09253b3b630fb776ae94478aa0275b\n1789519361.727778\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/model.safetensors.index.json.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\nb3ecdb63faa49b61b63f6451d56c0d2ebe46cc06\n1789519361.784819\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/tokenizer_config.json.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\n2380194bb3f18b62ccc0759e5d24fa2f9bd3a623\n1789519361.947552\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/chat_template.jinja.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\n3b66e93d4b31ff6ba4fbea744407c43bad179212\n1789519361.5808861\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/preprocessor_config.json.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\n893236748032d4bf033823d6a4a0d62b78b6bc0e\n1789519361.913384\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/special_tokens_map.json.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\ndc377df33b860e9945879131325e5723d5c8851a\n1789519361.945256\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/config.json.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\n0085f6fac3e412891f7652a231ee1fcbf1f43ff2\n1789519361.7469451\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/processor_config.json.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\nb3b1deadd0e6e18c2070fdb0c29074892ea58ffe\n1789519361.9313211\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/merges.txt.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\n354558edcdbd64ca7abd407b8be3d5d09d39d781\n1789519361.762783\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/tokenizer.json.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\nf7ac384cecf80a4e3ee4e7ad5603545c5a4d7f7d\n1789519362.017809\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/generation_config.json.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\n2008118ac97aec62b521284993cb4ccbc61e48cf\n1789519361.777799\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/vocab.json.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\n07fe068601babcefc22b1f9ce254ed0eede3d7fd\n1789519362.001343\n",
+    "ibm-granite--granite-docling-258M-mlx/.cache/huggingface/download/README.md.metadata": "e9939db25d2f296c8678d0491c4609a8c596c50a\ne0cb50bdb8b1e944b94ce22ab9f7ea2139289740\n1789519361.75884\n"
+  }
+}

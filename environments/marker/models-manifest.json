@@ -1,0 +1,361 @@
+{
+  "created_utc": "2026-09-23T01:40:17.061164+00:00",
+  "revisions": {
+    "datalab-to/surya-ocr-2-gguf": "6a3a4c30e5e74446d4f8b6afd05b2f2da970f470",
+    "datalab-to/surya_layout2": "0aee81d5fd9275c0582e545bf3a56944b1e75679"
+  },
+  "files": {
+    "environments/marker/models/fonts/GoNotoCurrent-Regular.ttf": {
+      "sha256": "882afbab965608c2d2bc627fd8016b962aa5a6be2d358f9de24a7b5967c5632e",
+      "bytes": 14700060
+    },
+    "environments/marker/models/ocr_error_detection/2025_02_18/.gitattributes": {
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "bytes": 1519
+    },
+    "environments/marker/models/ocr_error_detection/2025_02_18/README.md": {
+      "sha256": "a9d7ccd967379ca368a6495f523a63d1d582513406d2da37899f8bf51815db6b",
+      "bytes": 32
+    },
+    "environments/marker/models/ocr_error_detection/2025_02_18/config.json": {
+      "sha256": "e11e04c98a43e1ed1eff099b4d6cb6dffbeb24fd226f709365defcb0f9e9ef83",
+      "bytes": 647
+    },
+    "environments/marker/models/ocr_error_detection/2025_02_18/manifest.json": {
+      "sha256": "51408a4e2a69aa6ca91de4e91e953244b619ecf8bc28badfc3c30d653d643505",
+      "bytes": 161
+    },
+    "environments/marker/models/ocr_error_detection/2025_02_18/model.safetensors": {
+      "sha256": "42cd5698d62dcdd408628fe6d67c3e1981fc90523ca286f358f1dea8e212de3e",
+      "bytes": 270664948
+    },
+    "environments/marker/models/ocr_error_detection/2025_02_18/special_tokens_map.json": {
+      "sha256": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+      "bytes": 695
+    },
+    "environments/marker/models/ocr_error_detection/2025_02_18/tokenizer.json": {
+      "sha256": "bf1b59b7b11c95f194f51708d918eea378e09d05f84c0e1656dc5180e8117088",
+      "bytes": 2919362
+    },
+    "environments/marker/models/ocr_error_detection/2025_02_18/tokenizer_config.json": {
+      "sha256": "228e2c7cc6d20d298f7a3d69b89103f6dcb0b533c0b1146a6e6b6e7bb511ae35",
+      "bytes": 1198
+    },
+    "environments/marker/models/ocr_error_detection/2025_02_18/vocab.txt": {
+      "sha256": "fe0fda7c425b48c516fc8f160d594c8022a0808447475c1a7c6d6479763f310c",
+      "bytes": 995526
+    },
+    "environments/marker/models/surya-ocr-2-gguf/LICENSE": {
+      "sha256": "b6be9042dce439368b606444256cd97624a97c67dfae33957b87c3a0b461ae03",
+      "bytes": 14744
+    },
+    "environments/marker/models/surya-ocr-2-gguf/README.md": {
+      "sha256": "7b43065e8610d9d80c8f4ae222a775b4e945ba93b10c57cb2dd165f36dc0b775",
+      "bytes": 22524
+    },
+    "environments/marker/models/surya-ocr-2-gguf/chat_template.jinja": {
+      "sha256": "86f17a85672e7f367b5e6c6de6f67f53ede0fba4abb3d67c583a6ef647c1aa85",
+      "bytes": 2872
+    },
+    "environments/marker/models/surya-ocr-2-gguf/config.json": {
+      "sha256": "d83e969a656380a048fc53818d391771a852d488d132d7b49f87661805de84ec",
+      "bytes": 2582
+    },
+    "environments/marker/models/surya-ocr-2-gguf/generation_config.json": {
+      "sha256": "fcd6cd2c517d0216bac9fad71663bd5cfadc6234afbd7f52cc481299814e8f79",
+      "bytes": 131
+    },
+    "environments/marker/models/surya-ocr-2-gguf/preprocessor_config.json": {
+      "sha256": "957eb01d1ea45341a92d543daec95857a7cbeff5803834bc0603b27ba7b41b3f",
+      "bytes": 482
+    },
+    "environments/marker/models/surya-ocr-2-gguf/processor_config.json": {
+      "sha256": "bea20de99600980eaa9022d59bc460ae8ff16e00c9655ff279c56b5390533beb",
+      "bytes": 1301
+    },
+    "environments/marker/models/surya-ocr-2-gguf/surya-2-mmproj.gguf": {
+      "sha256": "98c0563673b1657ff6d021d1e5f04af06cbf61bb40c63ac613e8bb71b42fb2c0",
+      "bytes": 204986688
+    },
+    "environments/marker/models/surya-ocr-2-gguf/surya-2.gguf": {
+      "sha256": "1f18abe17b1ed8b4e47ee9b1ad0e274c93daf5efbb6b29a04ff1712e37051e05",
+      "bytes": 1266400864
+    },
+    "environments/marker/models/surya-ocr-2-gguf/tokenizer.json": {
+      "sha256": "7ecfe936390e39869c683e451974eb11d8c2d9057c42e68cd715098884809c05",
+      "bytes": 1656690
+    },
+    "environments/marker/models/surya-ocr-2-gguf/tokenizer_config.json": {
+      "sha256": "e76647013232039c96f277961522b1043411ad235697b2ae7e4d0a6ad465b728",
+      "bytes": 571
+    },
+    "environments/marker/models/surya-ocr-2-gguf/video_preprocessor_config.json": {
+      "sha256": "35e8751e716b66223ad93cac50cce693be954cc36c84ee1b38248e948c5c0a10",
+      "bytes": 615
+    },
+    "environments/marker/models/surya_layout2/LICENSE": {
+      "sha256": "b6be9042dce439368b606444256cd97624a97c67dfae33957b87c3a0b461ae03",
+      "bytes": 14744
+    },
+    "environments/marker/models/surya_layout2/README.md": {
+      "sha256": "13e6e87fa26a13e5c043fb8c7fa0300287d42ac7b5bb5a16d77107aaca69f3e9",
+      "bytes": 1447
+    },
+    "environments/marker/models/surya_layout2/config.json": {
+      "sha256": "bd2db9bcc338841fc4496b10a69f07ccc544b0c80e94d94482295197b23d5605",
+      "bytes": 1796
+    },
+    "environments/marker/models/surya_layout2/order/config.json": {
+      "sha256": "83e687c922ce1915adb212af882f54ba52dca17c5d556526af9d57c41b6e0124",
+      "bytes": 434
+    },
+    "environments/marker/models/surya_layout2/order/order_ar.pt": {
+      "sha256": "f381c38548015cbbe962611cbd2c80c59e88c3c25543ac20df9db16f84923ad8",
+      "bytes": 7072639
+    },
+    "environments/marker/models/surya_layout2/rfdetr_layout.pth": {
+      "sha256": "e01b79f858778cdad8a1384e644ac2b35f9c095fbfd102a34942e23f2f179fe7",
+      "bytes": 134915547
+    },
+    "environments/marker/bin/llama-b10964/LICENSE": {
+      "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "bytes": 1078
+    },
+    "environments/marker/bin/llama-b10964/ggml-metal-tuning": {
+      "sha256": "ee2b959018da5679cd3a4d7b5732ccb606774c4f8b7bda726312b2ea5f297ade",
+      "bytes": 87696
+    },
+    "environments/marker/bin/llama-b10964/ggml-rpc-server": {
+      "sha256": "c9720bade041559ace27bf16d21801d245f9e143e9c06c2e86cbe256bb7050cd",
+      "bytes": 132288
+    },
+    "environments/marker/bin/llama-b10964/libggml-base.0.24.0.dylib": {
+      "sha256": "9ff5b43ec0c457fc838663c8eb6653d81e2ea70d9aa7878c900e12283805db6b",
+      "bytes": 732936
+    },
+    "environments/marker/bin/llama-b10964/libggml-base.0.dylib": {
+      "sha256": "9ff5b43ec0c457fc838663c8eb6653d81e2ea70d9aa7878c900e12283805db6b",
+      "bytes": 732936
+    },
+    "environments/marker/bin/llama-b10964/libggml-base.dylib": {
+      "sha256": "9ff5b43ec0c457fc838663c8eb6653d81e2ea70d9aa7878c900e12283805db6b",
+      "bytes": 732936
+    },
+    "environments/marker/bin/llama-b10964/libggml-blas.0.24.0.dylib": {
+      "sha256": "6d5d4dbf3d4d2b315b22d20992753f0ffd36a322da2820c326ad008aa92463e7",
+      "bytes": 58776
+    },
+    "environments/marker/bin/llama-b10964/libggml-blas.0.dylib": {
+      "sha256": "6d5d4dbf3d4d2b315b22d20992753f0ffd36a322da2820c326ad008aa92463e7",
+      "bytes": 58776
+    },
+    "environments/marker/bin/llama-b10964/libggml-blas.dylib": {
+      "sha256": "6d5d4dbf3d4d2b315b22d20992753f0ffd36a322da2820c326ad008aa92463e7",
+      "bytes": 58776
+    },
+    "environments/marker/bin/llama-b10964/libggml-cpu.0.24.0.dylib": {
+      "sha256": "ebd847974d27f32588899bcc048b4a90ddfd13d47a50c87fa4d2e112e411bf0e",
+      "bytes": 968688
+    },
+    "environments/marker/bin/llama-b10964/libggml-cpu.0.dylib": {
+      "sha256": "ebd847974d27f32588899bcc048b4a90ddfd13d47a50c87fa4d2e112e411bf0e",
+      "bytes": 968688
+    },
+    "environments/marker/bin/llama-b10964/libggml-cpu.dylib": {
+      "sha256": "ebd847974d27f32588899bcc048b4a90ddfd13d47a50c87fa4d2e112e411bf0e",
+      "bytes": 968688
+    },
+    "environments/marker/bin/llama-b10964/libggml-metal.0.24.0.dylib": {
+      "sha256": "d737ba3cf15bc7f72073fe92056b7e2d742deb9a22f3fbadb61658c011de0a34",
+      "bytes": 2148136
+    },
+    "environments/marker/bin/llama-b10964/libggml-metal.0.dylib": {
+      "sha256": "d737ba3cf15bc7f72073fe92056b7e2d742deb9a22f3fbadb61658c011de0a34",
+      "bytes": 2148136
+    },
+    "environments/marker/bin/llama-b10964/libggml-metal.dylib": {
+      "sha256": "d737ba3cf15bc7f72073fe92056b7e2d742deb9a22f3fbadb61658c011de0a34",
+      "bytes": 2148136
+    },
+    "environments/marker/bin/llama-b10964/libggml-rpc.0.24.0.dylib": {
+      "sha256": "47507278d6ed8d911ea85244939d0961d1f6d8f65878097c8f0d7d951ffa194c",
+      "bytes": 191808
+    },
+    "environments/marker/bin/llama-b10964/libggml-rpc.0.dylib": {
+      "sha256": "47507278d6ed8d911ea85244939d0961d1f6d8f65878097c8f0d7d951ffa194c",
+      "bytes": 191808
+    },
+    "environments/marker/bin/llama-b10964/libggml-rpc.dylib": {
+      "sha256": "47507278d6ed8d911ea85244939d0961d1f6d8f65878097c8f0d7d951ffa194c",
+      "bytes": 191808
+    },
+    "environments/marker/bin/llama-b10964/libggml.0.24.0.dylib": {
+      "sha256": "3387040c81165ef98c8a673ac3314b2bc05ddda77fbad29e73d17852d8f658a9",
+      "bytes": 60128
+    },
+    "environments/marker/bin/llama-b10964/libggml.0.dylib": {
+      "sha256": "3387040c81165ef98c8a673ac3314b2bc05ddda77fbad29e73d17852d8f658a9",
+      "bytes": 60128
+    },
+    "environments/marker/bin/llama-b10964/libggml.dylib": {
+      "sha256": "3387040c81165ef98c8a673ac3314b2bc05ddda77fbad29e73d17852d8f658a9",
+      "bytes": 60128
+    },
+    "environments/marker/bin/llama-b10964/libllama-batched-bench-impl.dylib": {
+      "sha256": "3e44e36a41ee63fefc5483deb35bb6b66fb2cc46b1eb7d3b2bb6be51a19b497d",
+      "bytes": 56224
+    },
+    "environments/marker/bin/llama-b10964/libllama-bench-impl.dylib": {
+      "sha256": "ed75a86ccfd1b5ab01a8e53e0fae025960f1ea7e829c9d5bf677b95fa8c0351c",
+      "bytes": 321880
+    },
+    "environments/marker/bin/llama-b10964/libllama-cli-impl.dylib": {
+      "sha256": "da8bfbc72582c26d200eb92d810aab3babac23793ad7c471ec54f052493bef46",
+      "bytes": 237544
+    },
+    "environments/marker/bin/llama-b10964/libllama-common.0.4.1.dylib": {
+      "sha256": "ad11248f576762d49da2dcac04f3f02d711163d6fd690b04e05b4f9e94b7ec9a",
+      "bytes": 7618952
+    },
+    "environments/marker/bin/llama-b10964/libllama-common.0.dylib": {
+      "sha256": "ad11248f576762d49da2dcac04f3f02d711163d6fd690b04e05b4f9e94b7ec9a",
+      "bytes": 7618952
+    },
+    "environments/marker/bin/llama-b10964/libllama-common.dylib": {
+      "sha256": "ad11248f576762d49da2dcac04f3f02d711163d6fd690b04e05b4f9e94b7ec9a",
+      "bytes": 7618952
+    },
+    "environments/marker/bin/llama-b10964/libllama-completion-impl.dylib": {
+      "sha256": "7b5880c10b87a05aa580648322c5136be8f0cdc81ca7d87da354c06c49041abb",
+      "bytes": 103840
+    },
+    "environments/marker/bin/llama-b10964/libllama-fit-params-impl.dylib": {
+      "sha256": "b8fb08c703917cd793cc9a25f7cba691f455b3e08bfb5670c57fdf52e24fd745",
+      "bytes": 55264
+    },
+    "environments/marker/bin/llama-b10964/libllama-perplexity-impl.dylib": {
+      "sha256": "78a2dfc1fb69ff6e6876cb6d629d23be62e0e527bdc68d16e148eb6e0998db52",
+      "bytes": 155728
+    },
+    "environments/marker/bin/llama-b10964/libllama-quantize-impl.dylib": {
+      "sha256": "d6f30ae90e469fe1147948c7e6e588582673971dd1aa7d7e081c5cdb725e91ad",
+      "bytes": 96496
+    },
+    "environments/marker/bin/llama-b10964/libllama-server-impl.dylib": {
+      "sha256": "19723e6b57619d65a05b2aa3348a487974d1926685b94820365bc64c448056aa",
+      "bytes": 8980232
+    },
+    "environments/marker/bin/llama-b10964/libllama.0.4.1.dylib": {
+      "sha256": "ce2d0f2fb38474690394ae3ad5318a6136b1867c7379320816f35a6754d4a6f5",
+      "bytes": 3113072
+    },
+    "environments/marker/bin/llama-b10964/libllama.0.dylib": {
+      "sha256": "ce2d0f2fb38474690394ae3ad5318a6136b1867c7379320816f35a6754d4a6f5",
+      "bytes": 3113072
+    },
+    "environments/marker/bin/llama-b10964/libllama.dylib": {
+      "sha256": "ce2d0f2fb38474690394ae3ad5318a6136b1867c7379320816f35a6754d4a6f5",
+      "bytes": 3113072
+    },
+    "environments/marker/bin/llama-b10964/libmtmd.0.4.1.dylib": {
+      "sha256": "8bef6baa5117d8750b6cc46898eb2bd4f34cb1e8b5b7e08fc2cdc70b58b2e581",
+      "bytes": 1378704
+    },
+    "environments/marker/bin/llama-b10964/libmtmd.0.dylib": {
+      "sha256": "8bef6baa5117d8750b6cc46898eb2bd4f34cb1e8b5b7e08fc2cdc70b58b2e581",
+      "bytes": 1378704
+    },
+    "environments/marker/bin/llama-b10964/libmtmd.dylib": {
+      "sha256": "8bef6baa5117d8750b6cc46898eb2bd4f34cb1e8b5b7e08fc2cdc70b58b2e581",
+      "bytes": 1378704
+    },
+    "environments/marker/bin/llama-b10964/llama": {
+      "sha256": "ce6bdbb9f2182b9da0b3c56587da1e28f993974bf5b173ac9508cde1358823a6",
+      "bytes": 107320
+    },
+    "environments/marker/bin/llama-b10964/llama-batched-bench": {
+      "sha256": "8e8c86a2f305bf2d690fa73f178ef376b42b94f4d56028350a7b8d97d6b9eb43",
+      "bytes": 33488
+    },
+    "environments/marker/bin/llama-b10964/llama-bench": {
+      "sha256": "344e324bd11af253678088023fc9667ad255ffa18560a6e6eccb7425bf4cf940",
+      "bytes": 33464
+    },
+    "environments/marker/bin/llama-b10964/llama-cli": {
+      "sha256": "4fe9586d752415562eadde393f449b0ad519c8e66c4f8537f32eea5a24c47ed5",
+      "bytes": 49960
+    },
+    "environments/marker/bin/llama-b10964/llama-completion": {
+      "sha256": "3d3d8fd9265fe429b44b49244deb70d6712c93e31d9085b0cb660428fa4f07ab",
+      "bytes": 33472
+    },
+    "environments/marker/bin/llama-b10964/llama-cvector-generator": {
+      "sha256": "004e97bf20f144069100eb635953a1a6d2eb68569acad8fa6e144cfc8c27f9d2",
+      "bytes": 101800
+    },
+    "environments/marker/bin/llama-b10964/llama-export-lora": {
+      "sha256": "a52e02c6e7b62b0d344d511613161b386534a460bf2862c80509ae9b775d4258",
+      "bytes": 99856
+    },
+    "environments/marker/bin/llama-b10964/llama-fit-params": {
+      "sha256": "fea0f6a2e169aa2fe9812400df07c756fa5a2c7112d7cd575b2eefb338abd5e7",
+      "bytes": 33472
+    },
+    "environments/marker/bin/llama-b10964/llama-gemma3-cli": {
+      "sha256": "f7f9126b0881654bdb4c9ceab6de40f42e31998fa0c775505b5979ef7e8e567e",
+      "bytes": 35344
+    },
+    "environments/marker/bin/llama-b10964/llama-gguf-split": {
+      "sha256": "9f58a5ba3a5018dd9ab645b060d8ac4994bfd738d92a283e3b0cfbc0479d6152",
+      "bytes": 59952
+    },
+    "environments/marker/bin/llama-b10964/llama-imatrix": {
+      "sha256": "96173c537c8419bb6fca9b18eab28435247f917c433c174cb20ee69c12914c44",
+      "bytes": 239712
+    },
+    "environments/marker/bin/llama-b10964/llama-llava-cli": {
+      "sha256": "9a77293c34faa94ae6955f9b1da3dca9fa55cf09fcd0fff87c96f5ec44b9d547",
+      "bytes": 35344
+    },
+    "environments/marker/bin/llama-b10964/llama-minicpmv-cli": {
+      "sha256": "4baffe08bb410686ee032b1b2ff9a948bbde3fdc014dddf750f36978e3b40589",
+      "bytes": 35344
+    },
+    "environments/marker/bin/llama-b10964/llama-mtmd-cli": {
+      "sha256": "fa4be15ae96bf5d5baa38044ac784e2811a8fe239eab6f6cad1c099ff4f6c627",
+      "bytes": 85120
+    },
+    "environments/marker/bin/llama-b10964/llama-mtmd-debug": {
+      "sha256": "9148c17a42aa6f85b06d8b4c2c152a77d3f08f5ed5986c8a30c22e8bfb42379d",
+      "bytes": 75824
+    },
+    "environments/marker/bin/llama-b10964/llama-perplexity": {
+      "sha256": "0ef4bcec360f9466afce04fa1771fa7ab7fb3ba0d0e14d9dbf9b831cc46e89d3",
+      "bytes": 33472
+    },
+    "environments/marker/bin/llama-b10964/llama-quantize": {
+      "sha256": "321e69495f306bb825168802e0a1131553fa2ff8c0e6daa142c88fc4816110d1",
+      "bytes": 33472
+    },
+    "environments/marker/bin/llama-b10964/llama-qwen2vl-cli": {
+      "sha256": "9be4a36b2587c0216009b1ed59ac79b1e4dd2e885f326e8aeffac8aa37761d31",
+      "bytes": 35344
+    },
+    "environments/marker/bin/llama-b10964/llama-results": {
+      "sha256": "55a1d50c6ed58c974b43b6a8f1f525b8619cb1a98805fe29ffbcc9b5904e099c",
+      "bytes": 58784
+    },
+    "environments/marker/bin/llama-b10964/llama-server": {
+      "sha256": "4216ddf73348bd30d4ced17e510ee57edf597181ca009635d33a0bf26b33b5d2",
+      "bytes": 49984
+    },
+    "environments/marker/bin/llama-b10964/llama-tokenize": {
+      "sha256": "2a1588dc5a47c4069860df9185595a92a56ff038fe24e837da5b61ba4ec9a903",
+      "bytes": 58736
+    },
+    "environments/marker/bin/llama-b10964/llama-tts": {
+      "sha256": "4b892da2638c539f6c959bb78e342a01ddc280253645053fcd4f1cadb48d86ec",
+      "bytes": 57384
+    }
+  }
+}

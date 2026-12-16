@@ -1,0 +1,17 @@
+{
+  "id": "core-no-ocr",
+  "engine": "core",
+  "article_ids": [
+    "CD001797_Vermeulen_1993",
+    "CD001797_Hughes_2008"
+  ],
+  "exports": [
+    "core"
+  ],
+  "settings": {
+    "sort": false,
+    "table_strategy": "lines"
+  },
+  "schema_version": "1.0",
+  "timeout_seconds_per_export": 600
+}

@@ -1,0 +1,26 @@
+{
+  "id": "layout-html-no-ocr",
+  "engine": "4llm",
+  "article_ids": [
+    "CD001797_Vermeulen_1993",
+    "CD001797_Hughes_2008"
+  ],
+  "exports": [
+    "markdown-html"
+  ],
+  "settings": {
+    "ocr_mode": "NEVER",
+    "force_ocr": false,
+    "ocr_language": "eng",
+    "ocr_dpi": 150,
+    "force_text": true,
+    "write_images": true,
+    "embed_images": false,
+    "image_format": "png",
+    "show_progress": false,
+    "pages": null,
+    "edge_threshold": null
+  },
+  "schema_version": "1.0",
+  "timeout_seconds_per_export": 600
+}
